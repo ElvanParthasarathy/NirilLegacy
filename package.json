@@ -1,7 +1,7 @@
 {
   "name": "elvan-niril",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "engines": {
     "node": "20.x"
@@ -27,5 +27,23 @@
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "vite": "^7.2.4"
-  }
+  },
+  "description": "Legacy multi-company Tamil/English billing app (Elvan Niril) built with React 19 and Vite 7.",
+  "license": "MIT",
+  "author": {
+    "name": "Elvan Parthasarathy",
+    "email": "elvanpartha@gmail.com",
+    "url": "https://elvannavil.vercel.app"
+  },
+  "homepage": "https://elvankananam.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElvanParthasarathy/NirilLegacy.git"
+  },
+  "keywords": [
+    "billing",
+    "react",
+    "tamil",
+    "elvan-niril"
+  ]
 }
